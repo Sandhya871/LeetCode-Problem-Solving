@@ -1,4 +1,4 @@
-'''
+
 def find_largest(*numbers):
     largest = numbers[0]
     for num in numbers:
@@ -21,7 +21,7 @@ def second_lar():
             second_lar = num
     return second_lar
 print(second_lar())
-'''
+
 def second_lar():
     numbers = list(map(int,input("Enter numbers :").split()))
     if len(numbers)==0:
@@ -36,7 +36,7 @@ def second_lar():
             second_lar = num
     return second_lar
 print(second_lar())
-'''
+
 def two_sum(numbers, target):
     for i in range(len(numbers)):
         for j in range(, len(numbers)):
@@ -46,5 +46,5 @@ def two_sum(numbers, target):
     return []
 print(two_sum([12,23,4,5,6],9))
 
-'''
+
 
